@@ -119,7 +119,7 @@ export const portfolioData = {
   freelanceShowcase: [
     { id: 1, title: 'Freelance Showcase 1', image: '/assets/images/freelance/showcase-1.png' },
     { id: 2, title: 'Freelance Showcase 2', image: '/assets/images/freelance/showcase-2.png' },
-    { id: 3, title: 'Freelance Showcase 3', image: '/assets/images/freelance/showcase-1.png' },
+    { id: 3, title: 'SalesJar', image: '/assets/images/freelance/showcase-3.jpg' },
   ],
 
   clients: [
